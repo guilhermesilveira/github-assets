@@ -1,0 +1,50 @@
+{
+  "name": "github-assets",
+  "version": "0.1.0",
+  "description": "GitHub path-based asset storage helpers.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guilhermesilveira/github-assets.git"
+  },
+  "homepage": "https://github.com/guilhermesilveira/github-assets#readme",
+  "bugs": {
+    "url": "https://github.com/guilhermesilveira/github-assets/issues"
+  },
+  "keywords": [
+    "github",
+    "assets",
+    "storage",
+    "contents-api",
+    "typescript"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "eslint . --max-warnings 0",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^24.8.1",
+    "eslint": "^9.39.4",
+    "globals": "^16.4.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.1",
+    "vitest": "^4.1.1"
+  }
+}
